@@ -1,4 +1,4 @@
 image:
   repository: busybox
   tag: "1.36"
-memory: 32Mi  # too little on purpose
+memory: 288Mi  # too little on purpose
