@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gittest
+  namespace: shop
+spec:
+  selector:
+    matchLabels:
+      app: gittest
+  template:
+    metadata:
+      labels:
+        app: gittest
+    spec:
+      containers:
+        - name: gittest
+          image: busybox
+          command: ["sh", "-c", "dd if=/dev/zero of=/dev/null bs=40M count=1 && echo started && sleep 3600"]
+          resources:
+            limits:
+              memory: 32Mi  # too little on purpose
