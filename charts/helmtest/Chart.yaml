@@ -1,0 +1,4 @@
+apiVersion: v2
+name: helmtest
+description: A small app to test ZELQORA with
+version: 0.1.0
